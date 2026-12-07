@@ -287,10 +287,13 @@ def the_san_pham(cha, sp, khi_bam, rong=206, anh=160):
     def vao(e):
         if f.winfo_exists():
             f.configure(highlightbackground=CAM)
+            f.update_idletasks()
 
     def ra(e):
         if f.winfo_exists():
             f.configure(highlightbackground="#ececec")
+            f.update_idletasks()
+
     f.bind("<Enter>", vao)
     f.bind("<Leave>", ra)
     return f
