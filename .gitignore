@@ -1,0 +1,9 @@
+# Cấu hình có thể chứa mật khẩu
+.env
+# Dữ liệu chạy thật, bản sao dự phòng, sao lưu, log
+data/
+*.db
+*.db.tam
+__pycache__/
+*.pyc
+.vscode/

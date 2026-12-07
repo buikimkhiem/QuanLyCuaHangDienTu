@@ -1,0 +1,4 @@
+pyodbc>=5.0          # kết nối SQL Server (bắt buộc khi DB_LOAI=sqlserver) – cần Microsoft ODBC Driver 18 for SQL Server
+python-dotenv>=1.0   # đọc file .env (không cài thì app tự đọc .env dạng KEY=VALUE)
+Pillow               # không bắt buộc: thêm định dạng JPG/WEBP khi đổi ảnh sản phẩm, thu nhỏ ảnh mịn hơn
+# google-genai       # không bắt buộc: chatbot dùng Gemini khi có GEMINI_API_KEY (không có thì chạy offline)
